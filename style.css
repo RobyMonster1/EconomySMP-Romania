@@ -1,7 +1,5 @@
 
-/* =================================
-   ECONOMYSMP - BLUE BLACK WHITE THEME
-================================= */
+/* ===== ECONOMYSMP BLUE THEME ===== */
 
 :root {
   --bg: #050914;
@@ -15,17 +13,15 @@
   --line: #24466e;
 }
 
-/* FUNDAL */
 body {
   background-color: #050914;
-  color: #ffffff;
+  color: #fff;
   background-image:
     linear-gradient(#168cff12 1px, transparent 1px),
     linear-gradient(90deg, #168cff12 1px, transparent 1px);
 }
 
-/* MENIU */
-.topbar {
+.topbar, footer {
   background: #02050c;
   border-color: #168cff;
   color: #b8dfff;
@@ -38,22 +34,22 @@ body {
 
 .logo .gold,
 .logo small {
-  color: #ffffff;
+  color: #fff;
 }
 
-.pickaxe {
-  color: #168cff;
-  text-shadow: 3px 3px #061b38;
+.pickaxe,
+.pixel-tag span {
+  color: #42b5ff;
 }
 
 .header nav a {
-  color: #ffffff;
+  color: #fff;
 }
 
 .header nav a:hover,
 .header nav .selected {
   color: #42b5ff;
-  text-shadow: 0 0 12px #168cff;
+  text-shadow: 0 0 10px #168cff;
 }
 
 .header nav .discord {
@@ -61,7 +57,6 @@ body {
   border-color: #42b5ff;
 }
 
-/* HERO */
 .hero {
   background:
     linear-gradient(90deg, #050914 0%, #071326ee 45%, #061a3333 100%),
@@ -69,54 +64,41 @@ body {
 }
 
 .hero-bg {
-  background: radial-gradient(
-    ellipse at 75% 48%,
-    #168cff55,
-    transparent 55%
-  );
+  background: radial-gradient(ellipse at 75% 48%, #168cff55, transparent 55%);
 }
 
 .pixel-tag {
   background: #0c2340;
   border-color: #168cff;
-  color: #ffffff;
+  color: #fff;
 }
 
-.pixel-tag span {
+h1 em,
+.section-title h2 span,
+.shop-teaser h2 span,
+.community h2 span {
   color: #42b5ff;
+  text-shadow: 0 0 12px #168cff55;
 }
 
-h1 em {
-  color: #42b5ff;
-  text-shadow: 4px 4px #06234b;
-}
-
-/* BUTOANE */
 .btn {
   border-color: #02050c;
-  box-shadow: inset 0 0 0 2px #ffffff30,
-              4px 4px 0 #02050c;
 }
 
 .primary {
   background: #168cff;
-  color: #ffffff;
+  color: #fff;
 }
 
 .secondary {
   background: #101f38;
-  color: #ffffff;
+  color: #fff;
   border-color: #168cff;
 }
 
-.primary:hover,
-.secondary:hover {
-  filter: brightness(1.2);
-}
-
-/* INFORMATII SERVER */
-.hero-hud {
-  background: #071326ee;
+.hero-hud,
+.connect-panel {
+  background: #071326;
   border-color: #168cff;
 }
 
@@ -124,15 +106,16 @@ h1 em {
   border-color: #24466e;
 }
 
-.hero-hud small {
+.hero-hud small,
+.server-detail small {
   color: #b8c9df;
 }
 
-.hero-hud b {
-  color: #42b5ff;
+.hero-hud b,
+.server-detail strong {
+  color: #fff;
 }
 
-/* HOTBAR */
 .hotbar {
   background: #050914e8;
   border-color: #6684a8;
@@ -144,18 +127,16 @@ h1 em {
 }
 
 .hot.active {
-  border-color: #ffffff;
+  border-color: #fff;
   background: #168cff88;
 }
 
-/* SECTIUNI */
-.section-label {
-  color: #42b5ff;
-}
-
-.section-title h2 span,
-.shop-teaser h2 span,
-.community h2 span {
+.section-label,
+.feature-grid small,
+.product small,
+.cat-head span,
+.rules article>b,
+.rules h3 {
   color: #42b5ff;
 }
 
@@ -173,58 +154,41 @@ h1 em {
 .feature-art {
   color: #42b5ff;
   background: repeating-linear-gradient(
-    0deg,
-    #10294b 0 22px,
-    #0b1c34 22px 44px
+    0deg, #10294b 0 22px, #0b1c34 22px 44px
   );
 }
 
-.feature-grid small,
-.product small {
-  color: #42b5ff;
-}
-
 .feature-grid h3,
-.product h3 {
-  color: #ffffff;
+.product h3,
+.cat-head h2 {
+  color: #fff;
 }
 
 .feature-grid p,
-.product p {
+.product p,
+.rules p {
   color: #b8c9df;
 }
 
-/* CONECTARE */
-.connect-panel {
-  background: #0b1425;
+.server-cube,
+.item-icon {
+  color: #42b5ff;
+  background: #10294b;
   border-color: #168cff;
 }
 
-.server-cube {
-  color: #42b5ff;
-  background: #10294b;
-}
-
-.server-detail small {
-  color: #b8c9df;
-}
-
-.server-detail strong {
-  color: #ffffff;
-}
-
 .server-detail span,
-.feedback {
+.feedback,
+.product>b {
   color: #42b5ff;
 }
 
 .connect-panel button {
   background: #0756a8;
   border-color: #42b5ff;
-  color: #ffffff;
+  color: #fff;
 }
 
-/* MAGAZIN */
 .shop-teaser {
   background: #0b1c34;
 }
@@ -232,22 +196,18 @@ h1 em {
 .warning {
   background: #10294b;
   border-color: #168cff;
-  color: #ffffff;
+  color: #fff;
 }
 
 .category-tabs a {
   background: #0b1c34;
   border-color: #168cff;
-  color: #ffffff;
+  color: #fff;
 }
 
-.shop-category {
+.shop-category,
+.rules article {
   border-color: #24466e;
-}
-
-.cat-head span,
-.cat-head h2 {
-  color: #42b5ff;
 }
 
 .product.featured {
@@ -255,44 +215,11 @@ h1 em {
   background: #10213a;
 }
 
-.item-icon {
-  background: #10294b;
-  border-color: #168cff;
-}
-
-.product>b {
-  color: #42b5ff;
-}
-
-/* REGULI */
-.rules article {
-  border-color: #24466e;
-}
-
-.rules article>b,
-.rules h3 {
-  color: #42b5ff;
-}
-
-.rules p {
-  color: #b8c9df;
-}
-
-/* FOOTER */
-footer {
-  background: #02050c;
-  border-color: #168cff;
-  color: #b8c9df;
-}
-
-/* BANNER */
 .brand-banner {
   border-color: #168cff;
-  box-shadow: 8px 8px 0 #02050c,
-              0 0 25px #168cff88;
+  box-shadow: 8px 8px 0 #02050c, 0 0 25px #168cff88;
 }
 
-/* MOBILE MENU */
 @media(max-width:600px) {
   .header nav {
     background: #080f1d;
