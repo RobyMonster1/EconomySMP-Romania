@@ -1,0 +1,6 @@
+EconomySMP - logo si banner
+
+Incarca folderul assets in radacina repository-ului GitHub.
+Pastreaza exact numele fisierelor:
+- economysmp-logo.png
+- economysmp-banner.gif
