@@ -1,43 +1,40 @@
 <!doctype html>
 <html lang="ro">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EconomySMP — Aventura ta începe aici</title>
-  <meta name="description" content="Intră pe EconomySMP, serverul Minecraft Survival Multiplayer cu economie, shop și comunitate. IP: 193.46.81.92:30039">
-  <meta name="theme-color" content="#10130f"><meta property="og:title" content="EconomySMP — Aventura ta începe aici">
-  <meta property="og:description" content="Construiește. Tranzacționează. Cucerește-ți locul în comunitate.">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EconomySMP România — Survival • Economy • Kingdoms</title>
+<meta name="description" content="EconomySMP România — survival multiplayer cu economie, regate, imperii, rank-uri și comunitate. IP: 193.46.81.92:30039">
+<meta name="theme-color" content="#172515">
+<link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
-<header class="site-header"><a class="brand" href="./"><span class="brand-mark">E</span><span>ECONOMY<span class="accent">SMP</span><small>ROMÂNIA • SURVIVAL</small></span></a>
-<button class="menu-toggle" aria-label="Deschide meniul" aria-expanded="false">☰</button>
-<nav class="nav"><a class="active" href="./">Acasă</a><a href="./reguli.html">Reguli</a><a href="./magazin.html">Magazin</a><a href="#comunitate">Comunitate</a><a class="nav-cta" href="#join">Joacă acum <span>↗</span></a></nav></header>
+<div class="topbar"><span><i class="dot"></i> ECONOMYSMP NETWORK</span><span class="top-center">SURVIVAL • ECONOMY • KINGDOMS</span><span class="top-right">JAVA EDITION</span></div>
+<header class="header">
+<a class="logo" href="./"><span class="pickaxe">⚒</span><span>ECONOMY<span class="gold">SMP</span><small>ROMÂNIA</small></span></a>
+<button class="menu" aria-label="Meniu">☰</button>
+<nav><a class="selected" href="./">ACASĂ</a><a href="#features">MODURI</a><a href="./magazin.html">MAGAZIN</a><a href="./reguli.html">REGULI</a><a class="discord" href="https://discord.gg/PpzZqrXCkz" target="_blank" rel="noopener noreferrer">DISCORD ↗</a></nav>
+</header>
 <main>
 <section class="hero">
-  <div class="hero-grid"></div><div class="hero-content">
-    <div class="eyebrow"><span class="pulse"></span> SERVER ROMÂNESC • SURVIVAL ECONOMY</div>
-    <h1>Lumea ta.<br><span class="gradient-text">Regulile tale.</span></h1>
-    <p class="hero-copy">Pornește de la zero, construiește-ți imperiul și fă-ți un nume. O comunitate, o economie și aventuri fără sfârșit te așteaptă.</p>
-    <div class="hero-actions"><a class="button button-primary" href="#join">Intră pe server <span>→</span></a><a class="button button-ghost" href="./reguli.html">Descoperă regulile</a></div>
-    <div class="hero-stats"><div><strong>24/7</strong><span>Țintă de disponibilitate</span></div><div><strong>SMP</strong><span>Survival multiplayer</span></div><div><strong>RO</strong><span>Comunitate românească</span></div></div>
-  </div>
-  <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="floating-block block-one"></div><div class="floating-block block-two"></div><div class="floating-block block-three"></div><div class="island"><div class="grass"></div><div class="dirt"></div><div class="stone"></div><div class="tree"><i></i><b></b></div></div><div class="art-label"><span>✦</span> BUILD YOUR LEGACY</div></div>
-  <div class="hero-bottom"><span>SCROLL PENTRU A DESCOPERI</span><span class="scroll-line"></span><span>01 / 03</span></div>
+<div class="hero-bg"></div><img class="brand-banner" src="./assets/economysmp-banner.gif" alt="EconomySMP — banner și logo oficial"><div class="hero-copy">
+<div class="pixel-tag"><span>✦</span> UN NOU UNIVERS TE AȘTEAPTĂ</div>
+<h1>CONSTRUIEȘTE-ȚI<br><em>PROPRIUL IMPERIU.</em></h1>
+<p>Începe de la zero. Adună resurse. Ridică un regat. Cucerește-ți locul în lumea EconomySMP.</p>
+<div class="actions"><a class="btn primary" href="#connect">▶ JOACĂ ACUM</a><a class="btn secondary" href="./magazin.html">▣ VEZI MAGAZINUL</a></div>
+<div class="hero-hud"><div><small>SERVER IP</small><b>193.46.81.92:30039</b></div><div><small>GAMEMODE</small><b>SURVIVAL SMP</b></div><div><small>COMUNITATE</small><b>ROMÂNEASCĂ</b></div></div>
+</div>
+<div class="hotbar"><span class="hot active">⚔</span><span class="hot">◆</span><span class="hot">▣</span><span class="hot">✦</span><span class="hot">◈</span><span class="hot">⬟</span><span class="hot">▤</span><span class="hot">◇</span><span class="hot">✚</span><span class="hearts">♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥</span></div>
 </section>
-<section class="join-section section-wrap" id="join">
-  <div class="section-kicker">01 — CONECTEAZĂ-TE</div><div class="section-heading"><h2>Locul tău este <span class="accent">aici.</span></h2><p>Ai tot ce-ți trebuie pentru a începe. Copiază adresa și intră în joc.</p></div>
-  <div class="server-card"><div class="server-icon">⌘</div><div class="server-info"><span class="muted-label">ADRESA SERVERULUI</span><strong id="server-ip">193.46.81.92:30039</strong><span class="server-status"><i id="status-dot"></i><span id="status-text">Verificăm serverul…</span></span></div><button class="copy-button" id="copy-ip">Copiază IP <span>▣</span></button></div>
-  <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
-  <div class="note">Ai nevoie de Minecraft Java Edition. Verifică versiunea compatibilă în comunitatea serverului.</div>
-</section>
-<section class="features section-wrap" id="comunitate"><div class="section-kicker">02 — EXPERIENȚA ECONOMYSMP</div><div class="section-heading"><h2>Mai mult decât <span class="accent">survival.</span></h2><p>Un univers în care fiecare resursă, schimb și construcție contează.</p></div>
-<div class="feature-grid">
-<article class="feature-card"><div class="feature-icon">◈</div><span class="feature-number">01</span><h3>Economie în joc</h3><p>Strânge resurse, vinde, cumpără și construiește-ți propria avere prin schimburi inteligente.</p></article>
-<article class="feature-card"><div class="feature-icon">▦</div><span class="feature-number">02</span><h3>Construiește liber</h3><p>Ridică-ți baza, dezvoltă-ți terenul și lasă-ți amprenta în lumea Survival.</p></article>
-<article class="feature-card"><div class="feature-icon">✧</div><span class="feature-number">03</span><h3>Comunitate</h3><p>Joacă alături de alți pasionați, fă echipă și participă la aventurile comunității.</p></article>
+<section class="connect section" id="connect"><div class="section-label">01 / CONECTARE</div><div class="section-title"><h2>INTRĂ ÎN <span>LUME.</span></h2><p>Serverul te așteaptă. Copiază IP-ul și alătură-te aventurii.</p></div>
+<div class="connect-panel"><div class="server-cube">▦</div><div class="server-detail"><small>ADRESA SERVERULUI</small><strong>193.46.81.92:30039</strong><span id="status">● Status neverificat</span></div><button id="copy">COPIAZĂ IP <b>▣</b></button></div><div id="feedback" class="feedback"></div><p class="tiny-note">Verifică versiunea compatibilă în comunitatea serverului. IP-ul este Java Edition, dacă serverul este configurat astfel.</p></section>
+<section class="features section" id="features"><div class="section-label">02 / MODURI DE JOC</div><div class="section-title"><h2>MAI MULT DECÂT <span>SURVIVAL.</span></h2><p>Adună-ți aliații, dezvoltă-ți economia și lasă-ți amprenta.</p></div><div class="feature-grid">
+<article><div class="feature-art castle-art">♜</div><small>01 / TERITORII</small><h3>REGATE & IMPERII</h3><p>Clădește-ți propriul regat, dezvoltă-ți teritoriul și condu alături de prieteni.</p></article>
+<article><div class="feature-art coin-art">◉</div><small>02 / ECONOMIE</small><h3>COMERȚ & AVERE</h3><p>Strânge resurse, fă schimburi și construiește-ți propria economie.</p></article>
+<article><div class="feature-art sword-art">⚔</div><small>03 / AVENTURĂ</small><h3>SURVIVAL SMP</h3><p>Explorează, construiește, luptă și creează-ți povestea în lumea SMP.</p></article>
 </div></section>
-<section class="cta-band"><div><span class="section-kicker">AVENTURA TE AȘTEAPTĂ</span><h2>Ești gata să-ți scrii povestea?</h2></div><a class="button button-primary" href="#join">Copiază IP-ul <span>→</span></a></section>
+<section class="shop-teaser section"><div><div class="section-label">03 / MARKETPLACE</div><h2>ECHIPEAZĂ-TE<br><span>PENTRU AVENTURĂ.</span></h2><p>Rank-uri, kituri, chei, resurse și teritorii pentru povestea ta.</p></div><a class="btn primary" href="./magazin.html">DESCHIDE MAGAZINUL →</a></section>
+<section class="community section" id="community"><div class="section-label">04 / COMUNITATE</div><h2>NE VEDEM <span>ÎN JOC.</span></h2><p>Adună-ți prietenii și începe-ți aventura pe EconomySMP.</p><a class="btn secondary" href="https://discord.gg/PpzZqrXCkz" target="_blank" rel="noopener noreferrer">INTRĂ PE DISCORD ↗</a></section>
 </main>
-<footer class="footer"><a class="brand" href="./"><span class="brand-mark">E</span><span>ECONOMY<span class="accent">SMP</span><small>ROMÂNIA • SURVIVAL</small></span></a><span>© <span id="year"></span> EconomySMP. Toate drepturile rezervate.</span><div><a href="./reguli.html">Reguli</a><a href="./magazin.html">Magazin</a></div><small class="disclaimer">Acest server nu este afiliat cu Mojang sau Microsoft.</small></footer>
-<script src="./app.js"></script>
+<footer><a class="logo" href="./"><span class="pickaxe">⚒</span><span>ECONOMY<span class="gold">SMP</span><small>ROMÂNIA</small></span></a><span>© <span id="year"></span> ECONOMYSMP • NOT AN OFFICIAL MINECRAFT PRODUCT.</span><a href="./reguli.html">REGULI</a></footer>
+<script src="./assets/app.js"></script>
 </body></html>
